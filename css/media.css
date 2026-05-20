@@ -1,0 +1,631 @@
+html {
+    overflow-x: hidden;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+.section-one,
+.sectoin-thr {
+    overflow: hidden;
+}
+
+/* font  */
+@media (max-width: 767px) {
+    :root {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+    :root {
+        font-size: 12px;
+    }
+}
+
+@media (min-width: 1280px) {
+    .menu-btn {
+        display: none !important;
+    }
+}
+
+
+/* ================================================
+   SM — MOBILE (max-width: 767px)
+   ================================================ */
+@media screen and (max-width: 767px) {
+
+    .menu-btn {
+        display: flex;
+    }
+
+    .navbar {
+        padding-inline: 16px;
+    }
+
+    .lef-nav {
+        font-size: 24px;
+    }
+
+    .links {
+        display: none;
+    }
+
+    .subscribe-btn {
+        display: none;
+    }
+
+    .right-nav>a:first-child {
+        display: none;
+    }
+
+    .menu-btn {
+        display: flex;
+    }
+
+    /* Section one */
+    .section-one {
+        padding-top: 100px;
+        padding-bottom: 48px;
+    }
+
+    .container-sec-one {
+        padding-inline: 16px;
+    }
+
+    .content-sec-one {
+        flex-direction: column;
+        gap: 32px;
+    }
+
+    .left-sec-one,
+    .right-sec-one {
+        width: 100%;
+    }
+
+    .left-sec-one h2 {
+        font-size: 4.5rem;
+        line-height: 1;
+        margin-bottom: 24px;
+    }
+
+    .left-sec-one p {
+        font-size: 1.5rem;
+        padding: 12px;
+        margin-bottom: 24px;
+    }
+
+    .buttons {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .left-btn,
+    .right-btn {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .left-btn button,
+    .right-btn button {
+        width: 100%;
+        font-size: 1rem;
+        padding: 12px 16px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+        white-space: nowrap;
+    }
+
+    .image-right {
+        width: 100%;
+        max-width: 100%;
+        height: 260px;
+        transform: none;
+    }
+
+    .right-sec-one:hover .image-right {
+        transform: translate(-3px, -3px);
+    }
+
+    /* Section two */
+    .section {
+        padding-block: 48px;
+    }
+
+    .header-sec-two {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+        margin-bottom: 28px;
+    }
+
+    .header-sec-two h3 {
+        font-size: 3rem;
+    }
+
+    .content-sec-two {
+        flex-direction: column;
+        gap: 28px;
+    }
+
+    .left-content {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .right-content {
+        width: 100%;
+        flex-shrink: unset;
+    }
+
+    .inner-sec-two {
+        padding: 20px;
+        margin-bottom: 20px;
+    }
+
+    .card-sec-two {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .image-sec-two {
+        width: 100%;
+        margin-right: 0;
+    }
+
+    .image-sec-two img {
+        width: 100%;
+        height: 180px;
+    }
+
+    .info-card-sec-two {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+        align-items: unset;
+    }
+
+    .right-cards {
+        position: static;
+    }
+
+    .first-card,
+    .last-card {
+        padding: 20px;
+    }
+
+    .text-f-card {
+        width: 100%;
+    }
+
+    .first-card {
+        margin-bottom: 20px;
+    }
+
+    .button-sec-two {
+        width: fit-content;
+        margin: 32px auto;
+    }
+
+    .button-sec-two button {
+        width: 100%;
+    }
+
+    /* Section three */
+    .sectoin-thr {
+        padding-block: 48px;
+    }
+
+    .header-sec-thr h3 {
+        font-size: 3rem;
+    }
+
+    .header-sec-thr {
+        margin-bottom: 40px;
+    }
+
+    .cards-sec-thr {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .card-sec-thr {
+        width: 100%;
+    }
+
+    /* Section four */
+    .section-four {
+        padding-block: 48px;
+    }
+
+    .content-sec-four {
+        flex-direction: column;
+        gap: 40px;
+        margin-bottom: 40px;
+    }
+
+    .left-sec-four,
+    .right-sec-four {
+        width: 100%;
+    }
+
+    .left-sec-four h4 {
+        font-size: 2.25rem;
+        margin-bottom: 20px;
+    }
+
+    .icon-sec-four {
+        display: flex;
+        flex-wrap: nowrap;
+    }
+
+    .i-sec-four {
+        width: 36px;
+        height: 36px;
+        margin-right: 12px;
+    }
+
+    .left-sec-four p {
+        font-size: 1.25rem;
+        margin-bottom: 20px;
+    }
+
+    .right-sec-four {
+        padding: 24px;
+    }
+
+    .right-sec-four h5 {
+        font-size: 1.875rem;
+        margin-bottom: 20px;
+    }
+
+    .buttons-sec-four {
+        width: fit-content;
+        margin-top: 36px;
+    }
+
+    .buttons-sec-four button {
+        width: 100%;
+        font-size: 1.5rem;
+        padding: 20px 32px;
+    }
+
+    /* FOOTER */
+    .footer {
+        padding-block: 48px;
+    }
+
+    .first-footer {
+        flex-direction: column;
+        gap: 40px;
+        margin-bottom: 40px;
+    }
+
+    .list-footer-one,
+    .list-footer-two,
+    .list-footer-three {
+        width: 100%;
+        margin-right: 0;
+    }
+
+    .inner-footer {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+    }
+
+    .info-footer {
+        flex-wrap: wrap;
+        gap: 16px;
+    }
+
+    .info-footer a {
+        margin-right: 0;
+    }
+}
+
+
+/* ================================================
+   MD — TABLET (768px – 1023px)
+   ================================================ */
+@media screen and (min-width: 768px) and (max-width: 1023px) {
+
+
+    .menu-btn {
+        display: flex;
+    }
+
+    .lef-nav {
+        font-size: 24px;
+    }
+
+    .links {
+        display: none;
+    }
+
+    .subscribe-btn {
+        display: none;
+    }
+
+    .right-nav>a:first-child {
+        display: none;
+    }
+
+    .menu-btn {
+        display: flex;
+    }
+
+    .content-sec-one {
+        flex-direction: column;
+        gap: 48px;
+    }
+
+    .left-sec-one,
+    .right-sec-one {
+        width: 100%;
+    }
+
+    .left-sec-one h2 {
+        font-size: 4.5rem;
+    }
+
+    .image-right {
+        width: 100%;
+        max-width: 100%;
+        height: 400px;
+        transform: rotate(2deg);
+    }
+
+    .content-sec-two {
+        flex-direction: column;
+        gap: 32px;
+    }
+
+    .left-content {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .right-content {
+        width: 100%;
+        flex-shrink: unset;
+    }
+
+    .right-cards {
+        position: static;
+        display: flex;
+        gap: 24px;
+    }
+
+    .first-card,
+    .last-card {
+        flex: 1;
+        margin-bottom: 0;
+    }
+
+    .text-f-card {
+        width: 100%;
+    }
+
+    .info-card-sec-two {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .cards-sec-thr {
+        gap: 24px;
+    }
+
+    .card-sec-thr {
+        width: calc(50% - 12px);
+    }
+
+    .card-sec-thr:last-child {
+        width: calc(50% - 12px);
+        margin-inline: auto;
+    }
+
+
+    .content-sec-four {
+        flex-direction: column;
+        gap: 48px;
+    }
+
+    .left-sec-four,
+    .right-sec-four {
+        width: 100%;
+    }
+
+    .first-footer {
+        flex-wrap: wrap;
+        gap: 40px;
+    }
+
+    .list-footer-one {
+        width: 100%;
+    }
+
+    .list-footer-two {
+        width: calc(30% - 20px);
+        margin-right: 0;
+    }
+
+    .list-footer-three {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .inner-footer {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+    }
+}
+
+
+/* ================================================
+   LG (1024px – 1279px)
+   ================================================ */
+@media screen and (min-width: 1024px) and (max-width: 1279px) {
+
+
+    .links,
+    .right-nav {
+        display: none;
+    }
+
+    .menu-btn {
+        display: flex;
+    }
+
+
+    .content-sec-one {
+        flex-direction: row;
+        gap: 64px;
+        align-items: center;
+    }
+
+    .left-sec-one {
+        width: 47%;
+    }
+
+    .right-sec-one {
+        width: 47%;
+    }
+
+    .image-right {
+        width: 100%;
+        max-width: 100%;
+        height: 384px;
+        transform: rotate(2deg);
+    }
+
+    .right-sec-one:hover .image-right {
+        transform: translate(-3px, -3px) rotate(2deg);
+    }
+
+    .content-sec-two {
+        flex-direction: row;
+        gap: 32px;
+    }
+
+    .left-content {
+        flex: 2;
+        min-width: 0;
+    }
+
+    .right-content {
+        width: 280px;
+        flex-shrink: 0;
+    }
+
+    .right-cards {
+        position: sticky;
+        top: 32px;
+        display: block;
+    }
+
+    .first-card {
+        margin-bottom: 32px;
+    }
+
+    .card-sec-two {
+        flex-direction: row;
+    }
+
+    .image-sec-two {
+        width: auto;
+        margin-right: 24px;
+    }
+
+    .image-sec-two img {
+        width: 160px;
+        height: 128px;
+    }
+
+    .info-card-sec-two {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+
+    .cards-sec-thr {
+        gap: 24px;
+    }
+
+    .card-sec-thr {
+        width: calc(50% - 12px);
+    }
+
+    .card-sec-thr:last-child {
+        width: calc(50% - 12px);
+        margin-inline: auto;
+    }
+
+
+    .content-sec-four {
+        flex-direction: row;
+        gap: 64px;
+        align-items: center;
+    }
+
+    .left-sec-four {
+        width: 48%;
+    }
+
+    .right-sec-four {
+        flex: 1;
+        width: auto;
+    }
+
+    /* FOOTER */
+    .first-footer {
+        flex-wrap: wrap;
+        gap: 32px;
+    }
+
+    .list-footer-one {
+        width: 36%;
+    }
+
+    .list-footer-two {
+        width: 14%;
+        margin-right: 0;
+    }
+
+    .list-footer-three {
+        flex: 1;
+        min-width: 0;
+    }
+}
+
+
+/* ================================================
+   XL (1280px+)
+   ================================================ */
+@media screen and (min-width: 1280px) {
+
+    .cards-sec-thr {
+        gap: 43px;
+    }
+
+    .card-sec-thr {
+        width: 31%;
+    }
+
+    .card-sec-thr:last-child {
+        width: 31%;
+        margin-inline: unset;
+    }
+
+    .info-card-sec-two {
+        display: flex;
+        flex-wrap: nowrap;
+        gap: 24px;
+    }
+}
